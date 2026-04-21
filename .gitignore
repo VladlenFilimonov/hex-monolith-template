@@ -1,0 +1,27 @@
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Local environment overrides
+.env
+.env.*
+!.env.example
+*.local
+
+# Gradle and Kotlin build state
+.gradle/
+.kotlin/
+**/.gradle/
+**/.kotlin/
+**/build/

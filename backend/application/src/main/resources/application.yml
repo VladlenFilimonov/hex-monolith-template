@@ -1,0 +1,17 @@
+ktor:
+    deployment:
+        host: ${HTTP_HOST:0.0.0.0}
+        port: ${HTTP_PORT:8080}
+    application:
+        modules:
+            - com.example.template.application.ApplicationKt.module
+
+app:
+    db:
+        jdbcUrl: ${DB_JDBC_URL:jdbc:postgresql://localhost:5432/template}
+        user: ${DB_USER:template}
+        password: ${DB_PASSWORD:template}
+    notification:
+        # Set to enable the HTTP webhook adapter (account-out). If empty, falls back to the
+        # in-memory adapter bundled in `application` — handy for tests and local runs.
+        accountDeletedWebhookUrl: ${ACCOUNT_DELETED_WEBHOOK_URL:}

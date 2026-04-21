@@ -1,0 +1,5 @@
+{
+  "accountId": "{{ANY_STRING}}",
+  "displayName": "Alice Anderson",
+  "createdAt": "{{ANY_STRING}}"
+}

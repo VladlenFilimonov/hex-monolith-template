@@ -1,0 +1,6 @@
+{
+  "productId": "{{ANY_STRING}}",
+  "name": "Premium Widget",
+  "ownerAccountId": "acc-owner-1",
+  "createdAt": "{{ANY_STRING}}"
+}

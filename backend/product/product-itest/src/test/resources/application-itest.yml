@@ -1,0 +1,5 @@
+app:
+    db:
+        jdbcUrl: jdbc:postgresql://localhost:5432/test
+        user: test
+        password: test

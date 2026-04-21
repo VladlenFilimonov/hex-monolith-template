@@ -1,0 +1,4 @@
+{
+  "accountId": "{{ANY_STRING}}",
+  "productId": "{{ANY_STRING}}"
+}

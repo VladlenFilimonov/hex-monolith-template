@@ -1,0 +1,4 @@
+{
+  "errorCode": "{{ANY_STRING}}",
+  "errorMessage": "{{ANY_STRING}}"
+}
